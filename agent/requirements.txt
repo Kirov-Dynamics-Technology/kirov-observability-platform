@@ -1,6 +1,6 @@
-httpx==0.28.1
-prometheus-client==0.26.0
-orjson==3.12.0
-fastapi==0.141.1
-uvicorn[standard]==0.53.0
-pydantic==2.13.5
+httpx==0.29.0
+prometheus-client==0.27.0
+orjson==3.13.0
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
